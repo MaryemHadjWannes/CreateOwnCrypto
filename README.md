@@ -18,13 +18,21 @@ Create your own cryptocurrency with **BunnyToken**! This project demonstrates ho
 
 ---
 
+## 🗺️ How it works
+
+![BunnyToken from code to a token in your wallet](docs/diagrams/bunny-token.svg)
+
+`BunnyToken` extends OpenZeppelin's `ERC20` with the name **Bunny** and the symbol **BUNNY**. The Truffle migration deploys it with an initial supply of 1,000,000 tokens, all minted to the deploying account (18 decimals, so 1,000,000 x 10^18 base units). From there, the standard ERC-20 functions apply: `transfer`, `approve`, `balanceOf`.
+
+---
+
 ## 📦 Installation
 
 ### Prerequisites
 Ensure you have the following installed:
 - **Node.js** (v16.x or higher)
 - **npm** (Node Package Manager)
-- **Hardhat** (Ethereum development environment)
+- **Truffle** (Ethereum development environment) and **Ganache** for a local chain
 - **Metamask** (optional, for testing on networks)
 
 ### Steps to Install
@@ -35,10 +43,5 @@ Ensure you have the following installed:
    ```
 2. Install Dependencies:
    ```bash
-   npm install 
+   cd contracts && npm install
    ```
-
-
-   
-
-
